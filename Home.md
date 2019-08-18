@@ -1,0 +1,1 @@
+After downloading the code, install "Microsoft.CodeDom.Providers.DotNetCompilerPlatform.BinFix" from NuGet Packet Manager
